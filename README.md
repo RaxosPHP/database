@@ -8,7 +8,7 @@
 
 A PDO query builder and an ORM configured with PHP attributes for SQLite, MySQL and MariaDB.
 
-[Documentation](https://raxos.dev/database/) | [Packagist](https://packagist.org/packages/raxos/database) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/database/) | [Packagist](https://packagist.org/packages/raxos/database) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Prepared queries, expressions, transactions and query logging.
 - Models with casts, views, soft deletes, computed values and relationship attributes.
@@ -74,13 +74,13 @@ Model cursors hydrate 100 items per batch by default and release identities intr
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=database
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
